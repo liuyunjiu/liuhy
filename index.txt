@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Durapower Due Diligence Report</title>
+    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body class="bg-slate-50 text-slate-700 font-sans">
+
+    <div class="flex">
+        <!-- Sticky Sidebar Navigation -->
+        <header class="sticky top-0 h-screen w-64 bg-white border-r border-slate-200 p-6 flex-shrink-0">
+            <div class="flex items-center mb-10">
+                <span class="bg-blue-600 text-white rounded-md p-2">
+                    <i data-lucide="file-check-2" class="w-8 h-8"></i>
+                </span>
+                <h1 class="text-xl font-bold ml-3 text-slate-800">Due Diligence Report</h1>
+            </div>
+            <nav id="main-nav">
+                <ul class="space-y-2">
+                    <li><a href="#summary" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="file-text" class="w-4 h-4 mr-3"></i>Summary</a></li>
+                    <li><a href="#overview" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="building-2" class="w-4 h-4 mr-3"></i>Company Overview</a></li>
+                    <li><a href="#financials" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="trending-up" class="w-4 h-4 mr-3"></i>Financial Overview</a></li>
+                    <li><a href="#market" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="gem" class="w-4 h-4 mr-3"></i>Market Reputation</a></li>
+                    <li><a href="#swot" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="swords" class="w-4 h-4 mr-3"></i>SWOT</a></li>
+                    <li><a href="#risks" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="alert-triangle" class="w-4 h-4 mr-3"></i>Risk</a></li>
+                    <li><a href="#conclusion" class="nav-link flex items-center p-2 text-slate-600 rounded-md hover:bg-slate-100"><i data-lucide="check-check" class="w-4 h-4 mr-3"></i>Conclusion</a></li>
+                </ul>
+            </nav>
+            <div class="absolute bottom-6 left-6 text-xs text-slate-400">
+                <p>Date:</p>
+                <p>2025年9月19日</p>
+                <p class="mt-2">&copy; Soochow Securities LIU HAOYANG</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-10">
+            <div class="max-w-4xl mx-auto">
+                <div class="mb-8">
+                    <h2 class="text-3xl font-bold text-slate-900">DURAPOWER Holdings</h2>
+                    <p class="text-lg text-slate-500">Comprehensive Due Diligence Report</p>
+                </div>
+
+                <!-- 1. 报告摘要 -->
+                <section id="summary" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="file-text" class="icon"></i>Executive Summary</h3>
+                    <div class="card">
+                        <p class="mb-4">Durapower achieved a pivotal financial inflection point in 2023, with revenues doubling and a successful turnaround to profitability, underscoring the effectiveness of its business model and market expansion strategy. Leveraging its end-to-end vertical integration capabilities, a flawless safety record of over 1 billion kilometers, and multiple internationally recognized certifications, the company has built solid technological moats in both e-mobility and energy storage. Backed by strong financial resources and strategic synergies from its controlling shareholder Banpu NEXT, Durapower is well-positioned to accelerate its global expansion.</p>
+                        <p>Nevertheless, the company faces two key challenges: first, the widespread use of the “Durapower” brand name in consumer markets has diluted its professional image in the industrial sector; second, its wholly-owned subsidiary in the critical China market has a history of legal disputes, posing potential operational and reputational risks. Overall, Durapower represents a high-growth investment opportunity, but requires prudent management of its brand strategy and thorough due diligence on its legal risks in China.</p>
+                    </div>
+                </section>
+
+                <!-- 2. 公司概况与核心业务 -->
+                <section id="overview" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="building-2" class="icon"></i>Company Overview and Core Business</h3>
+                    <div class="card space-y-6">
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">Business Model and Market Positioning</h4>
+                            <p>Durapower, founded in 2009, focuses on the design, manufacturing, and system integration of high-performance lithium-ion batteries (LIBs). As a key partner to automotive manufacturers, the company provides…<strong>Tier-one supplier</strong>，The company focuses on four high-value B2B markets: e-mobility, stationary energy storage systems (ESS), marine applications, and specialty vehicles, explicitly excluding the consumer electronics segment.</p>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">Technological Advantages</h4>
+                            <ul class="list-disc list-inside space-y-2 text-slate-600">
+                                <li><strong>Vertical Integration Capabilities:</strong> The company possesses end-to-end, fully customizable capabilities, covering the entire value chain from individual battery cells to complete battery systems.</li>
+                                <li><strong>Outstanding Safety Record:</strong> The company has accumulated over 1 billion kilometers of safe operational mileage globally, maintaining a flawless safety record for more than ten years.</li>
+                                <li><strong>High Performance and Durability：</strong> The products feature high energy density and ultra-fast charging capabilities, and have successfully passed rigorous environmental testing.</li>
+                                <li><strong>Authoritative Certifications:</strong> The company has obtained top-tier industry certifications, including IATF 16949 (automotive) and Bureau Veritas (classification society for marine applications).</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">Global Expansion Strategy</h4>
+                            <p>The company’s operations span 25 countries and 70 cities worldwide. It is actively pursuing a global expansion strategy, planning to establish new manufacturing facilities in Suzhou, China, and Thailand, while exploring the establishment of a production base in the United States.</p>
+                        </div>
+                    </div>
+                </section>
+    
+                <!-- 3. Analysis of Financial Health -->
+                <section id="financials" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="trending-up" class="icon"></i>Analysis of Financial Health</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="card">
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">Earnings Performance and Growth Trajectory</h4>
+                            <p class="mb-4">The company achieved a major financial breakthrough in 2023, with annual revenue more than doubling to<strong>SGD 87.3 million</strong>and turning profitable after a loss in 2022. This indicates that its business model has entered a phase of rapid growth and self-sustaining momentum.</p>
+                            <canvas id="revenueChart"></canvas>
+                        </div>
+                        <div class="card">
+                            <h4 class="font-semibold text-lg text-slate-800 mb-2">Funding History and Shareholder Support</h4>
+                             <blockquote class="border-l-4 border-blue-500 pl-4 text-slate-600 italic">
+                                Banpu NEXT’s increased stake represents not only a financial investment but also a strategic integration, providing Durapower with stable order visibility and significant industrial synergies.
+                            </blockquote>
+                            <ul class="mt-4 space-y-2">
+                                <li><strong>Strategic Investment:</strong> In March 2023, Thai energy giant <span class="font-bold text-blue-600">Banpu NEXT</span> injected USD 70 million into the company, increasing its stake to 65.10% and becoming the controlling shareholder.</li>
+                                <li><strong>Debt Capital Raising:</strong> In October 2021, the company secured USD 6 million in traditional debt financing from HSBC.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 4. 市场与声誉评估 -->
+                <section id="market" class="report-section mb-12">
+                     <h3 class="section-title"><i data-lucide="gem" class="icon"></i>Market and Reputation Assessment</h3>
+                     <div class="card">
+                         <h4 class="font-semibold text-lg text-slate-800 mb-2">Dual Nature of Brand Image</h4>
+                         <p class="mb-4">The Durapower brand exhibits a pronounced duality, posing challenges to the cultivation of its professional image.</p>
+                         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                             <div class="bg-red-50 border border-red-200 rounded-lg p-4">
+                                 <h5 class="font-semibold text-red-800 flex items-center"><i data-lucide="thumbs-down" class="w-4 h-4 mr-2"></i>Consumer Market</h5>
+                                 <p class="text-sm text-red-700 mt-1">On social media platforms and e-commerce websites, the “Durapower” brand is strongly associated with consumer products such as flashlights and electric shavers, resulting in brand recognition confusion.</p>
+                             </div>
+                             <div class="bg-green-50 border border-green-200 rounded-lg p-4">
+                                 <h5 class="font-semibold text-green-800 flex items-center"><i data-lucide="thumbs-up" class="w-4 h-4 mr-2"></i>B2B Industrial Market</h5>
+                                 <p class="text-sm text-green-700 mt-1">The company’s reputation is primarily established and endorsed through strategic collaborations with industry leaders, flagship projects (such as the AGV project at Tuas Port, Singapore), and authoritative industry certifications.</p>
+                             </div>
+                         </div>
+                     </div>
+                </section>
+
+                <!-- 5. 综合评估 (SWOT分析) -->
+                <section id="swot" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="swords" class="icon"></i>Overall Assessment (SWOT Analysis)</h3>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="card-swot bg-green-50">
+                            <h4 class="font-bold text-lg text-green-800 mb-3 flex items-center"><i data-lucide="shield-check" class="w-6 h-6 mr-2"></i>Strengths</h4>
+                            <ul class="list-disc list-inside space-y-2 text-green-900">
+                                <li>Strong Technology and Safety Track Record</li>
+                                <li>Strong Financial Backing and Strategic Synergies</li>
+                                <li>Successful Market Validation and High Growth</li>
+                                <li>
+                      Comprehensive Global Expansion Strategy and Partner Ecosystem</li>
+                            </ul>
+                        </div>
+                        <div class="card-swot bg-red-50">
+                            <h4 class="font-bold text-lg text-red-800 mb-3 flex items-center"><i data-lucide="shield-alert" class="w-6 h-6 mr-2"></i>Weaknesses</h4>
+                            <ul class="list-disc list-inside space-y-2 text-red-900"><li>Brand Image is Diluted in the Consumer Market</li>
+                                <li>Limited Governance Independence as a Subsidiary</li>
+                                <li>Certain Legal Risks Exist within the Chinese Subsidiary</li>
+                                <li>Historical financial data indicate that the company’s profitability has experienced fluctuations.</li>
+                            </ul>
+                        </div><div class="card-swot bg-sky-50">
+                            <h4 class="font-bold text-lg text-sky-800 mb-3 flex items-center"><i data-lucide="lightbulb" class="w-6 h-6 mr-2"></i>Opportunities</h4>
+                            <ul class="list-disc list-inside space-y-2 text-sky-900">
+                                <li>Tailwinds from the Global Energy Transition</li>
+                                <li>Exploring New Markets and Applications Across the US and European Regions</li>
+                                <li>Sustainable Value Chain with Battery Recycling Initiatives</li>
+                                <li>
+                      Ongoing Support from Renewable Energy Policies Across Countries</li> </ul>
+                        </div>
+                        <div class="card-swot bg-amber-50">
+                             <h4 class="font-bold text-lg text-amber-800 mb-3 flex items-center"><i data-lucide="cloud-lightning" class="w-6 h-6 mr-2"></i>Threats</h4>
+                            <ul class="list-disc list-inside space-y-2 text-amber-900">
+                                <li>Highly Competitive Landscape Driven by Global Battery Giants</li>
+                                <li>Fluctuations in Raw Material Costs and Associated Supply Chain Risks</li>
+                                <li>Risk of Disruption Due to Next-Generation Battery Technology Developments</li>
+                                <li>Global Macroeconomic Uncertainty</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 6. 风险揭示 -->
+                <section id="risks" class="report-section mb-12">
+                    <h3 class="section-title"><i data-lucide="alert-triangle" class="icon"></i>Risk</h3>
+                    <div class="card space-y-4">
+                        <div class="p-4 border border-yellow-300 bg-yellow-50 rounded-lg">
+                            <h5 class="font-semibold text-yellow-800 flex items-center"><i data-lucide="gavel" class="w-5 h-5 mr-2"></i>Legal and Compliance Risks</h5>
+                            <p class="text-yellow-700 mt-1">The company’s wholly-owned Chinese subsidiary, Suzhou Xinzhong Energy Technology Co., Ltd., has a history of legal risk records, including court judgments, past filings, and hearing notices. While the group maintains a strong overall reputation, these issues may pose potential operational and reputational risks in the critical Chinese market and warrant further in-depth investigation.</p>
+                        </div>
+                        <div class="p-4 border border-orange-300 bg-orange-50 rounded-lg">
+                             <h5 class="font-semibold text-orange-800 flex items-center"><i data-lucide="users" class="w-5 h-5 mr-2"></i>Market Competition Risks</h5>
+                            <p class="text-orange-700 mt-1">The company faces intense competition from global battery leaders, including China’s CATL and BYD, as well as South Korea’s LG and Samsung. These competitors possess significant advantages in scale, cost structure, and R&D investment, potentially exerting pressure on Durapower in terms of pricing and technological capabilities.</p>
+                        </div>
+                        <div class="p-4 border border-rose-300 bg-rose-50 rounded-lg">
+                            <h5 class="font-semibold text-rose-800 flex items-center"><i data-lucide="flask-conical" class="w-5 h-5 mr-2"></i>Technology Iteration Risk</h5>
+                            <p class="text-rose-700 mt-1">Breakthroughs in next-generation technologies, such as solid-state batteries, could pose disruptive challenges to the existing lithium-ion technology pathway. The company needs to maintain substantial R&D investment to address potential technological shifts.</p>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 7. 结论与建议 -->
+                <section id="conclusion" class="report-section mb-12">
+                    <h3 class="sBreakthroughs in next-generation technologies, such as solid-state batteries, could pose disruptive challenges to the existing lithium-ion technology pathway. The company needs to maintain substantial R&D investment to address potential technological shifts.ection-title"><i data-lucide="check-check" class="icon"></i>Conslusion</h3>
+                    <div class="card">
+                        <h4 class="font-semibold text-lg text-slate-800 mb-2">Conclusion</h4>
+                        <p class="mb-6">Durapower is a company demonstrating strong potential across technology, market presence, and financial performance. It achieved profitability in 2023 and benefits from robust support from its controlling shareholder, laying a solid foundation for future growth. Its core technologies and exemplary safety record serve as key competitive advantages in the B2B market. However, brand recognition confusion and legal risks associated with its Chinese subsidiary are notable weaknesses that require careful management. Overall, Durapower represents a high-growth investment opportunity worthy of attention.</p>
+                        
+                    
+                        </ol>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
